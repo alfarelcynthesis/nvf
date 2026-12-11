@@ -41,22 +41,21 @@ in {
         inherit (config.vim.languages.markdown.extensions) render-markdown-nvim markview-nvim;
       in
         mkMerge [
-          # Don't set option unless we have a useful setting for it.
+          # Don't set the option unless we have a useful setting for it.
           (mkIf (snacks-picker.enable || mini-pick.enable || telescope.enable || fzf-lua.enable) {
-            # It doesn't detect/choose this.
-            # Some pickers and completion plugins don't get detected correctly by the checkhealth, but they all work.
-            # Values taken from the [config's](https://github.com/obsidian-nvim/obsidian.nvim/blob/main/lua/obsidian/config/init.lua) valid ones.
+            # This setting is not chosen automatically.
+            # Values taken from the config's valid ones (in each lua/obsidian/picker/<picker>.lua file).
             picker.name =
               if snacks-picker.enable
-              then "snacks.pick"
+              then "snacks.picker"
               else if mini-pick.enable
               then "mini.pick"
               else if telescope.enable
               then "telescope.nvim"
               else if fzf-lua.enable
               then "fzf-lua"
-              # NOTE: Shouldn't happen with the if-guard.
-              else null;
+              # Detect this early and explicitly.
+              else throw "If you see this, nvf's obsidian.nvim module has an incorrect or-guard.";
           })
 
           # Should be disabled automatically, but still shows up in render-markdown's checkhealth.
