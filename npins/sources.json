@@ -2363,21 +2363,17 @@
       "hash": "sha256-6LC1IxH3h2T8cMOtwUiJst7+Bk9Uux9tG2xiCbr8hPc="
     },
     "obsidian-nvim": {
-      "type": "GitRelease",
+      "type": "Git",
       "repository": {
         "type": "GitHub",
         "owner": "obsidian-nvim",
         "repo": "obsidian.nvim"
       },
-      "pre_releases": false,
-      "version_upper_bound": null,
-      "release_prefix": null,
+      "branch": "main",
       "submodules": false,
-      "version": "v3.16.4",
-      "revision": "190bcb5f6a6f36f69754cdddd1abf6cdb54641e7",
-      "url": "https://api.github.com/repos/obsidian-nvim/obsidian.nvim/tarball/refs/tags/v3.16.4",
-      "hash": "sha256-9Su5t8cJAHlXV+EE4GLa1+BhezfHZIZgl2P6kBrkX8E=",
-      "frozen": true
+      "revision": "1a9900dbfcef761be75e2161dfdc9cf14a681f3e",
+      "url": "https://github.com/obsidian-nvim/obsidian.nvim/archive/1a9900dbfcef761be75e2161dfdc9cf14a681f3e.tar.gz",
+      "hash": "sha256-zB/Tv2OLcSUSFbJmku1cCKED6Gi5qM/cFG2pcuDQ0sA="
     },
     "octo-nvim": {
       "type": "Git",
